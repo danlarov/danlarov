@@ -57,11 +57,26 @@
 
 <div align="center">
   
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=danlarov&show_icons=true&theme=radical&hide_border=true&count_private=true)
+### 📈 Моя активность
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=danlarov&layout=compact&theme=radical&hide_border=true&langs_count=8)
+| Показатель | Значение |
+|------------|----------|
+| 📅 Коммитов (всего) | Скоро появится |
+| 🔥 Текущий стрик | 1 день |
+| ⭐ Длиннейший стрик | 1 день |
+| 📁 Репозиториев | 3 |
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=danlarov&theme=radical&hide_border=true)
+---
+
+### 🛠 Используемые языки
+
+*Статистика языков появится автоматически после первых коммитов в `main` ветку*
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=danlarov&layout=compact&theme=radical)
+
+### 📊 Общая статистика
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=danlarov&show_icons=true&theme=radical)
 
 </div>
 
