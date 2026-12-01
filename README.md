@@ -1,6 +1,6 @@
 <div align="center">
   
-# 💫 Даниэль
+# 💫 Daniel
 
 ### 📱 Mobile Developer | Flutter • Kotlin • PHP
 
@@ -12,26 +12,26 @@
 
 ---
 
-## 🧑‍💻 Обо мне
+## 🧑‍💻 About Me
 
-Привет! Я Даниэль — мобильный разработчик из Москвы, Россия 🇷🇺
+Hi! I'm Daniel, a mobile developer from Moscow, Russia 🇷🇺
 
-Разрабатываю приложения, которые решают реальные задачи пользователей. Люблю чистый код, продуманную архитектуру и когда всё работает как часы.
+I develop applications that solve real user problems. I love clean code, well-thought-out architecture, and when everything works like clockwork.
 
-🔹 **Основной стек:** Flutter (Dart) + Kotlin (Android)  
-🔹 **Знаю бэкенд:** PHP + SQL (проектирую БД и пишу API)  
-🔹 **Понимаю Java** — перешёл на Kotlin, но Java не забываю  
-🔹 **Инструменты:** Git, Figma, Postman, Android Studio, VS Code
+🔹 **Core stack:** Flutter (Dart) + Kotlin (Android)  
+🔹 **Backend knowledge:** PHP + SQL (I design databases and write APIs)  
+🔹 **I understand Java** — switched to Kotlin, but I don't forget Java  
+🔹 **Tools:** Git, Figma, Postman, Android Studio, VS Code
 
-📌 **Сейчас в фокусе:** углубление в Flutter, изучение Compose Multiplatform
+📌 **Currently focusing on:** deepening my Flutter expertise, exploring Compose Multiplatform
 
 ---
 
-## 🛠 Технологический стек
+## 🛠 Tech Stack
 
 <div align="center">
   
-### 🎯 Основные технологии
+### 🎯 Core Technologies
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
@@ -40,7 +40,7 @@
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### 🧰 Инструменты
+### 🧰 Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -53,28 +53,28 @@
 
 ---
 
-## 📊 GitHub статистика
+## 📊 GitHub Statistics
 
 <div align="center">
   
-### 📈 Моя активность
+### 📈 My Activity
 
-| Показатель | Значение |
+| Metric | Value |
 |------------|----------|
-| 📅 Коммитов (всего) | Скоро появится |
-| 🔥 Текущий стрик | 1 день |
-| ⭐ Длиннейший стрик | 1 день |
-| 📁 Репозиториев | 3 |
+| 📅 Total commits | Coming soon |
+| 🔥 Current streak | 1 day |
+| ⭐ Longest streak | 1 day |
+| 📁 Repositories | 3 |
 
 ---
 
-### 🛠 Используемые языки
+### 🛠 Languages Used
 
-*Статистика языков появится автоматически после первых коммитов в `main` ветку*
+*Language statistics will appear automatically after the first commits to the `main` branch*
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=danlarov&layout=compact&theme=radical)
 
-### 📊 Общая статистика
+### 📊 General Statistics
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=danlarov&show_icons=true&theme=radical)
 
@@ -82,18 +82,18 @@
 
 ---
 
-## 🚀 Что ты найдёшь в моих репозиториях
+## 🚀 What You'll Find in My Repositories
 
-| Тип проекта | Описание |
+| Project Type | Description |
 |-------------|----------|
-| 📱 **Flutter-приложения** | Кроссплатформенные мобильные приложения с красивым UI и бизнес-логикой |
-| 🤖 **Kotlin/Android** | Нативные Android-приложения, работа с камерой, геолокацией, базами данных |
-| 🔗 **PHP + SQL** | REST API, авторизация, работа с БД, админ-панели |
-| 🧩 **Pet-проекты** | Эксперименты, туториалы, полезные сниппеты |
+| 📱 **Flutter Apps** | Cross-platform mobile applications with beautiful UI and business logic |
+| 🤖 **Kotlin/Android** | Native Android apps, working with camera, geolocation, and databases |
+| 🔗 **PHP + SQL** | REST APIs, authentication, database operations, admin panels |
+| 🧩 **Pet Projects** | Experiments, tutorials, useful snippets |
 
 ---
 
-## 📫 Связаться со мной
+## 📫 Contact Me
 
 <div align="center">
   
@@ -105,15 +105,15 @@
 
 ---
 
-## ☕ Поддержать развитие
+## ☕ Support Development
 
-Если мои проекты и идеи тебе полезны или интересны — можешь поддержать меня. Это поможет тратить больше времени на код, эксперименты и полезный контент.
+If my projects and ideas are useful or interesting to you, you can support me. This will help me spend more time on code, experiments, and useful content.
 
 <div align="center">
   
-[![Поддержать](https://img.shields.io/badge/Поддержать_проект-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://yoomoney.ru/fundraise/1GV365N919A.260405)
+[![Support](https://img.shields.io/badge/Support_Project-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://yoomoney.ru/fundraise/1GV365N919A.260405)
 
-**Спасибо, что заглянул!** 🙌
+**Thanks for stopping by!** 🙌
 
 </div>
 
@@ -121,9 +121,9 @@
 
 <div align="center">
   
-### ⚡ Факт обо мне
-> *"Код, который работает сегодня, завтра станет легаси. Код, который понятен сегодня, останется полезным навсегда."*
+### ⚡ Fun Fact About Me
+> *"Code that works today will become legacy tomorrow. Code that is understandable today will remain useful forever."*
 
-📍 Москва, Россия
+📍 Moscow, Russia
 
 </div>
