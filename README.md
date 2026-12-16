@@ -111,7 +111,7 @@ If my projects and ideas are useful or interesting to you, you can support me. T
 
 <div align="center">
   
-[![Support](https://img.shields.io/badge/Support_Project-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://yoomoney.ru/fundraise/1GV365N919A.260405)
+[![Support](https://img.shields.io/badge/Support_Project-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://ko-fi.com/danlarin)
 
 **Thanks for stopping by!** 🙌
 
