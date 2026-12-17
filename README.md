@@ -124,6 +124,6 @@ If my projects and ideas are useful or interesting to you, you can support me. T
 ### ⚡ Fun Fact About Me
 > *"Code that works today will become legacy tomorrow. Code that is understandable today will remain useful forever."*
 
-📍 Moscow, Russia
+📍 Baku, Azerbaijan
 
 </div>
