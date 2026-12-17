@@ -14,7 +14,7 @@
 
 ## 🧑‍💻 About Me
 
-Hi! I'm Daniel, a mobile developer from Moscow, Russia 🇷🇺
+Hi! I'm Daniel, a mobile developer from Baku, Azerbaijan
 
 I develop applications that solve real user problems. I love clean code, well-thought-out architecture, and when everything works like clockwork.
 
